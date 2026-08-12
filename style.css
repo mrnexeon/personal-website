@@ -221,8 +221,8 @@ div.project {
     margin-bottom: 15px;
 }
 div.project img.thumbnail {
-    width: 140px;
-    height: 105px;
+    width: 120px;
+    height: 120px;
     object-fit: cover;
     flex-shrink: 0;
     margin-right: 0;
