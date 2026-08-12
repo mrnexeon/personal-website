@@ -214,9 +214,22 @@ hr {
 /*****************************************************************************/
 /* Project list */
 div.project {
+    display: flex;
+    gap: 15px;
     border: 1px solid #ccc;
     padding: 10px 15px;
     margin-bottom: 15px;
+}
+div.project img.thumbnail {
+    width: 140px;
+    height: 77px;
+    object-fit: cover;
+    flex-shrink: 0;
+    margin-right: 0;
+    border: 1px solid #ccc;
+}
+div.project .project-body {
+    min-width: 0;
 }
 div.project h3 {
     margin: 0 0 5px 0;
