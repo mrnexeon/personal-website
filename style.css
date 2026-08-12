@@ -222,7 +222,7 @@ div.project {
 }
 div.project img.thumbnail {
     width: 140px;
-    height: 77px;
+    height: 105px;
     object-fit: cover;
     flex-shrink: 0;
     margin-right: 0;
