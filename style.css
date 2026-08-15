@@ -83,6 +83,10 @@ div.shelf a:hover img {
     transform: translateY(-4px);
 }
 
+div.video-card a:hover img.film-strip {
+    transform: translateY(-4px);
+}
+
 div.shelf figcaption {
     font-size: 0.8em;
     line-height: 1.2em;
@@ -249,28 +253,25 @@ div.video-grid {
 }
 
 div.video-card {
-    position: relative;
+    text-align: center;
 }
 
-div.video-card h3 {
-    position: absolute;
-    top: -8px;
-    left: 6px;
-    z-index: 0;
-    margin: 0;
-    font-size: 0.95em;
+div.video-card a {
+    display: block;
+}
+
+div.video-card figcaption {
+    font-size: 0.8em;
     line-height: 1.2em;
-    color: #222;
 }
 
 img.film-strip {
     --s: 6px; /* control the size */
     --c: #666;
 
-    position: relative;
-    z-index: 1;
     display: block;
-    margin: 15px 0 0 0;
+    margin: 0 auto 6px auto;
+    transition: transform 0.15s ease;
     width: calc(20 * var(--s));
     aspect-ratio: 1.25;
     object-fit: cover;
