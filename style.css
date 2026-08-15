@@ -292,7 +292,7 @@ table.subject td {
 }
 
 table.subject tr.name {
-    background: #a5d6a7;
+    background: #66bb6a;
 }
 
 table.subject tr.name td {
@@ -300,7 +300,7 @@ table.subject tr.name td {
 }
 
 table.subject tr.learned {
-    background: #c8e6c9;
+    background: #a5d6a7;
 }
 
 table.subject tr.learned td {
