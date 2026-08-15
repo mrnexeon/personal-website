@@ -414,7 +414,12 @@ div.video-text-col {
     min-width: 0;
     display: flex;
     flex-direction: column;
-    gap: 22px;
+    gap: 18px;
+}
+
+div.video-entry {
+    height: 76px;
+    overflow: hidden;
 }
 
 div.video-entry h2 {
@@ -446,6 +451,9 @@ div.video-entry p.video-desc {
     }
     div.video-filmstrip a {
         width: 45%;
+    }
+    div.video-entry {
+        height: auto;
     }
 }
 
