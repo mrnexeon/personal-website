@@ -271,9 +271,9 @@ img.film-strip {
     --c: #222;
 
     display: block;
-    margin: 0 auto;
+    margin: 0;
     transition: transform 0.15s ease;
-    width: calc(20 * var(--s));
+    width: 100%;
     aspect-ratio: 1.25;
     object-fit: cover;
     background:
@@ -281,7 +281,7 @@ img.film-strip {
         0 0/calc(2 * var(--s)) calc(100% - var(--s)) padding-box;
     border: var(--s) solid var(--c);
     padding: calc(var(--s) * 2.5) calc(var(--s) * 1.5);
-    box-sizing: content-box;
+    box-sizing: border-box;
 }
 
 @media (max-width: 700px) {
