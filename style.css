@@ -292,19 +292,19 @@ table.subject td {
 }
 
 table.subject tr.name {
-    background: #b2ff59;
+    background: #007a3d;
 }
 
 table.subject tr.name td {
-    color: #1b4332;
+    color: #fff;
 }
 
 table.subject tr.learned {
-    background: #ccff90;
+    background: #e3f2e9;
 }
 
 table.subject tr.learned td {
-    color: #1b4332;
+    color: #00542a;
 }
 
 /*****************************************************************************/
