@@ -83,7 +83,7 @@ div.shelf a:hover img {
     transform: translateY(-4px);
 }
 
-div.video-card a:hover img.film-strip {
+div.video-card a:hover img.video-thumb {
     transform: translateY(-4px);
 }
 
@@ -266,22 +266,14 @@ div.video-card figcaption {
     margin-top: 6px;
 }
 
-img.film-strip {
-    --s: 6px; /* control the size */
-    --c: #666;
-
+img.video-thumb {
     display: block;
     margin: 0;
-    transition: transform 0.15s ease;
-    width: calc(100% - 5 * var(--s));
+    width: 100%;
     aspect-ratio: 16 / 9;
     object-fit: cover;
-    background:
-        conic-gradient(at 50% var(--s), var(--c) 75%, #0000 0)
-        0 0/calc(2 * var(--s)) calc(100% - var(--s)) padding-box;
-    border: var(--s) solid var(--c);
-    padding: calc(var(--s) * 2.5) calc(var(--s) * 1.5);
-    box-sizing: content-box;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.35);
+    transition: transform 0.15s ease;
 }
 
 @media (max-width: 700px) {
