@@ -284,6 +284,7 @@ table.subject {
     margin-bottom: 10px;
 }
 
+table.subject tr,
 table.subject td {
     border: none;
     text-align: left;
