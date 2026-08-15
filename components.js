@@ -21,7 +21,8 @@ class SiteHeader extends HTMLElement {
 
     this.innerHTML = `
 <div id="header">
-<h1>arkhipov</h1>
+<img id="header-image" src="media/aardvark.jpg" alt="Aardvark" onmouseenter="this.src='media/aardvark_surprised.jpg'" onmouseleave="this.src='media/aardvark.jpg'">
+<h1>aarkhipov.com</h1>
 <p class="tagline">Software Engineer</p>
 <ul id="navlist">
 ${nav}
