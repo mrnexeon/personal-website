@@ -281,13 +281,14 @@ div.subjects {
 table.subject {
     width: 100%;
     border-collapse: collapse;
+    margin-bottom: 10px;
 }
 
 table.subject tr,
 table.subject td {
     border: none;
     text-align: left;
-    padding: 8px 14px;
+    padding: 12px 18px;
 }
 
 table.subject tr.name {
