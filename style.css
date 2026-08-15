@@ -91,7 +91,7 @@ div.shelf figcaption {
 /*****************************************************************************/
 /* Main page title */
 div#header h1 {
-    font-size: 300%;
+    font-size: 250%;
     font-family: "SFMono-Regular", "Consolas", "Menlo", monospace;
     margin-bottom: 0;
 }
@@ -221,12 +221,11 @@ div.project {
     margin-bottom: 15px;
 }
 div.project img.thumbnail {
-    width: 120px;
-    height: 120px;
+    width: 100px;
+    height: 100px;
     object-fit: cover;
     flex-shrink: 0;
     margin-right: 0;
-    border: 1px solid #ccc;
 }
 div.project .project-body {
     min-width: 0;
