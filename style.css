@@ -263,6 +263,7 @@ div.video-card a {
 div.video-card figcaption {
     font-size: 0.8em;
     line-height: 1.2em;
+    margin-top: 6px;
 }
 
 img.film-strip {
@@ -270,7 +271,7 @@ img.film-strip {
     --c: #222;
 
     display: block;
-    margin: 0 auto 6px auto;
+    margin: 0 auto;
     transition: transform 0.15s ease;
     width: calc(20 * var(--s));
     aspect-ratio: 1.25;
