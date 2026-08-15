@@ -265,7 +265,7 @@ div.video-card h3 {
 
 img.film-strip {
     --s: 6px; /* control the size */
-    --c: #222;
+    --c: #666;
 
     position: relative;
     z-index: 1;
