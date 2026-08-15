@@ -275,41 +275,39 @@ hr {
 /*****************************************************************************/
 /* Subject tables */
 div.subjects {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
     margin: 15px 0 25px 0;
 }
 
 table.subject {
-    width: 260px;
+    width: 100%;
     border-collapse: collapse;
-    border-radius: 6px;
-    overflow: hidden;
-    box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+    border: 3px solid #003300;
+    margin-bottom: 10px;
+    font-family: "Verdana", sans-serif;
 }
 
 table.subject td {
     border: none;
     text-align: left;
-    padding: 8px 12px;
+    padding: 8px 14px;
 }
 
 table.subject tr.name {
-    background: #1b4332;
+    background: #00ff00;
 }
 
 table.subject tr.name td {
-    color: #fff;
+    color: #000;
     font-weight: bold;
+    text-shadow: 1px 1px 0 #fff;
 }
 
 table.subject tr.learned {
-    background: #74c69d;
+    background: #ccff00;
 }
 
 table.subject tr.learned td {
-    color: #0b2e1d;
+    color: #003300;
 }
 
 /*****************************************************************************/
