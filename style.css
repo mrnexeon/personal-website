@@ -292,12 +292,11 @@ table.subject td {
 }
 
 table.subject tr.name {
-    background: #4caf50;
+    background: #81c784;
 }
 
 table.subject tr.name td {
     color: #fff;
-    font-weight: bold;
 }
 
 table.subject tr.learned {
