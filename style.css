@@ -308,7 +308,7 @@ table.subject tr.learned td {
 }
 
 table.subject.mono tr.name {
-    background: #111;
+    background: #555;
 }
 
 table.subject.mono tr.name td {
@@ -316,11 +316,11 @@ table.subject.mono tr.name td {
 }
 
 table.subject.mono tr.learned {
-    background: #eee;
+    background: #f0f0f0;
 }
 
 table.subject.mono tr.learned td {
-    color: #222;
+    color: #333;
 }
 
 /*****************************************************************************/
