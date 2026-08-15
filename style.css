@@ -268,7 +268,7 @@ div.video-card figcaption {
 
 img.film-strip {
     --s: 6px; /* control the size */
-    --c: #222;
+    --c: #666;
 
     display: block;
     margin: 0;
