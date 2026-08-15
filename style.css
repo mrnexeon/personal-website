@@ -230,6 +230,10 @@ h2 {
     margin-top: 1em;
 }
 
+h2.uni-title {
+    margin-top: 2em;
+}
+
 /* Page and header backgrounds */
 div#content {
     padding: 1px 1px 30px 20px;
