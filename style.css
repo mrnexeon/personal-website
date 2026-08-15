@@ -274,7 +274,7 @@ img.film-strip {
     margin: 0;
     transition: transform 0.15s ease;
     width: 100%;
-    aspect-ratio: 1.25;
+    aspect-ratio: 16 / 9;
     object-fit: cover;
     background:
         conic-gradient(at 50% var(--s), var(--c) 75%, #0000 0)
