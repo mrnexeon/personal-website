@@ -5,6 +5,7 @@ class SiteHeader extends HTMLElement {
       ['home', 'index.html', 'Home'],
       ['projects', 'projects.html', 'Projects'],
       ['library', 'library.html', 'Library'],
+      ['videos', 'videos.html', 'Videos'],
       ['studies', 'studies.html', 'Studies'],
       ['about', 'about.html', 'About'],
     ];
