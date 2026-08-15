@@ -307,6 +307,22 @@ table.subject tr.learned td {
     color: #00542a;
 }
 
+table.subject.mono tr.name {
+    background: #111;
+}
+
+table.subject.mono tr.name td {
+    color: #fff;
+}
+
+table.subject.mono tr.learned {
+    background: #eee;
+}
+
+table.subject.mono tr.learned td {
+    color: #222;
+}
+
 /*****************************************************************************/
 /* Project list */
 div.project {
