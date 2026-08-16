@@ -14,12 +14,12 @@ class SiteHeader extends HTMLElement {
         return isActive ? `<li id="active">${link}</li>` : `<li>${link}</li>`;
       })
       .join('\n')
-      + `\n<li><a href="media/files/Andrei_Arkhipov_CV.pdf" download>CV</a></li>`
+      + `\n<li><a href="media/files/Andrei_Arkhipov_Resume.pdf" download>Resume</a></li>`
       + `\n<li><a href="mailto:the.nexeon@gmail.com">Contact</a></li>`;
 
     this.innerHTML = `
 <div id="header">
-<a href="media/files/Andrei_Arkhipov_CV.pdf" download>
+<a href="media/files/Andrei_Arkhipov_Resume.pdf" download>
 <img id="header-image" src="media/aardvark.jpg" alt="Aardvark" onmouseenter="this.src='media/aardvark_surprised.jpg'" onmouseleave="this.src='media/aardvark.jpg'">
 </a>
 <h1>aarkhipov.com</h1>
