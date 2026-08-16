@@ -141,6 +141,10 @@ div.shelf figcaption {
 
 /*****************************************************************************/
 /* Main page title */
+a:has(> img#header-image) {
+    display: inline-block;
+}
+
 img#header-image {
     display: block;
     max-width: 128px;
