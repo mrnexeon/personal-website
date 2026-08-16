@@ -265,6 +265,16 @@ p#icons {
     vertical-align: middle;
 }
 
+.icon-whatsapp svg {
+    stroke: #567;
+    stroke-width: 12px;
+    paint-order: stroke fill;
+}
+
+.icon-whatsapp:hover svg {
+    stroke: #222;
+}
+
 .icon-link:hover svg {
     fill: #222;
 }
