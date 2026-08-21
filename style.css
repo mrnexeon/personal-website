@@ -199,6 +199,24 @@ div.caption {
     text-align: center;
 }
 
+figure.pswp-gallery {
+    /*text-align: center;*/
+}
+
+figure.pswp-gallery img {
+    box-sizing: border-box;
+    padding: 0.5em;
+    border: 1px solid #c8ccd1;
+    margin: 0 auto;
+}
+
+figure.pswp-gallery figcaption {
+    margin-top: 0.5em;
+    /*line-height: 1.2em;*/
+    color: #666;
+    text-align: left;
+}
+
 div.stackbox {
     text-align: center;
     border: 1px solid #ccc;
