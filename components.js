@@ -21,7 +21,7 @@ class SiteHeader extends HTMLElement {
 <div id="header">
 <img id="header-image" src="media/aardvark.jpg" alt="Aardvark" onmouseenter="this.src='media/aardvark_surprised.jpg'" onmouseleave="this.src='media/aardvark.jpg'" onclick="const a=document.createElement('a');a.href='media/files/Andrei_Arkhipov_Resume.pdf';a.download='';a.click();">
 <h1>aarkhipov.com</h1>
-<p class="tagline">Software Engineer</p>
+<p class="tagline">Andrei Arkhipov</p>
 <ul id="navlist">
 ${nav}
 </ul>
