@@ -1,3 +1,16 @@
+(function () {
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.googletagmanager.com/gtag/js?id=G-H3B4873TKN';
+  document.head.appendChild(script);
+
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  window.gtag = gtag;
+  gtag('js', new Date());
+  gtag('config', 'G-H3B4873TKN');
+})();
+
 class SiteHeader extends HTMLElement {
   connectedCallback() {
     const active = this.getAttribute('active') || '';
