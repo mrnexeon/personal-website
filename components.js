@@ -32,7 +32,7 @@ class SiteHeader extends HTMLElement {
 
     this.innerHTML = `
 <div id="header">
-<img id="header-image" src="media/aardvark.jpg" alt="Aardvark" onmouseenter="this.src='media/aardvark_surprised.jpg'" onmouseleave="this.src='media/aardvark.jpg'" onclick="window.location.href='cv.html';">
+<img id="header-image" src="media/aardvark.jpg" alt="Aardvark" onmouseenter="this.src='media/aardvark_surprised.jpg'" onmouseleave="this.src='media/aardvark.jpg'" onclick="const a=document.createElement('a');a.href='media/files/Arkhipov_CV.pdf';a.download='';a.click();">
 <h1>aarkhipov.com</h1>
 <p class="tagline">Andrei Arkhipov</p>
 <ul id="navlist">
