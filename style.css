@@ -59,6 +59,7 @@ a.pdf-box {
     padding: 16px 24px;
     margin-bottom: 20px;
     text-decoration: none;
+    cursor: pointer;
 }
 
 a.pdf-box span {
