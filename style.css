@@ -55,21 +55,13 @@ th {
 a.pdf-box {
     display: inline-flex;
     align-items: center;
-    gap: 14px;
     background: #e5e5e5;
-    border-radius: 4px;
     padding: 16px 24px;
     margin-bottom: 20px;
     text-decoration: none;
 }
 
-a.pdf-box img {
-    margin-right: 0;
-    flex-shrink: 0;
-}
-
 a.pdf-box span {
-    color: #567;
     text-decoration: underline;
 }
 
