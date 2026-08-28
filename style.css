@@ -52,18 +52,16 @@ th {
 
 /*****************************************************************************/
 /* CV page: PDF download box */
-a.pdf-box {
+div.pdf-box {
     display: inline-flex;
     align-items: center;
     background: #e5e5e5;
     padding: 16px 24px;
     margin-bottom: 20px;
-    text-decoration: none;
-    cursor: pointer;
 }
 
-a.pdf-box span {
-    text-decoration: underline;
+div.pdf-box a {
+    cursor: pointer;
 }
 
 /*****************************************************************************/
