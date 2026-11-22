@@ -65,6 +65,22 @@ div.pdf-box a {
 }
 
 /*****************************************************************************/
+/* CV page: name block with photo on the right */
+div.cv-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+img.cv-photo {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    margin-top: 0.67em;
+}
+
+/*****************************************************************************/
 /* CV page: borderless two-column table */
 table.cv-table {
     table-layout: fixed;
