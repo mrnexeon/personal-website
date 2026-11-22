@@ -571,3 +571,33 @@ hr {
     border: none;
     background-color: #ccc;
 }
+
+/*****************************************************************************/
+@page {
+    margin: 15mm 15mm;
+}
+
+@media print {
+    site-header,
+    site-footer,
+    div.pdf-box {
+        display: none;
+    }
+    body {
+        margin: 0;
+        width: auto;
+    }
+    div#content {
+        padding: 0;
+        width: auto;
+    }
+    a {
+        color: inherit;
+    }
+    tr {
+        break-inside: avoid;
+    }
+    h2 {
+        break-after: avoid;
+    }
+}
